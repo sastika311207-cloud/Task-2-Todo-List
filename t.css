@@ -1,0 +1,172 @@
+
+/* Basic page styling */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Main container */
+.todo-container {
+    background-color: white;
+    width: 90%;
+    max-width: 500px;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.2);
+}
+
+/* Heading */
+h1 {
+    text-align: center;
+    color: #333;
+    margin-bottom: 10px;
+}
+
+p {
+    text-align: center;
+    color: #777;
+    margin-bottom: 25px;
+}
+
+/* Input section */
+.input-section {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+input {
+    flex: 1;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 15px;
+    outline: none;
+}
+
+input:focus {
+    border-color: #667eea;
+}
+
+/* Add button */
+button {
+    padding: 12px 18px;
+    background-color: #667eea;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+button:hover {
+    background-color: #5266d5;
+}
+
+/* Task list */
+ul {
+    list-style: none;
+}
+
+li {
+    background-color: #f4f4f8;
+    padding: 12px;
+    margin-bottom: 10px;
+    border-radius: 8px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+
+/* Responsive design */
+@media (max-width: 480px) {
+    .todo-container {
+        padding: 20px;
+    }
+
+    .input-section {
+        flex-direction: column;
+    }
+}
+
+/* Task text */
+li span {
+    flex: 1;
+    font-size: 15px;
+    color: #333;
+    overflow-wrap: anywhere;
+}
+
+/* Common task button styling */
+li button {
+    padding: 8px 10px;
+    margin-left: 5px;
+    font-size: 12px;
+}
+
+/* Complete button */
+li button:nth-of-type(1) {
+    background-color: #28a745;
+}
+
+/* Edit button */
+li button:nth-of-type(2) {
+    background-color: #f0ad4e;
+}
+
+/* Delete button */
+li button:nth-of-type(3) {
+    background-color: #dc3545;
+}
+
+/* Button hover effects */
+li button:hover {
+    opacity: 0.8;
+}
+
+/* Responsive task layout */
+@media (max-width: 480px) {
+    li {
+        flex-wrap: wrap;
+        gap: 8px;
+    }
+
+    li span {
+        width: 100%;
+        flex-basis: 100%;
+    }
+
+    li button {
+        margin-left: 0;
+    }
+}
+
+/* Filter buttons */
+.filter-section {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.filter-btn {
+    background-color: #e8e8f0;
+    color: #444;
+    padding: 9px 15px;
+}
+
+.filter-btn.active {
+    background-color: #667eea;
+    color: white;
+}
